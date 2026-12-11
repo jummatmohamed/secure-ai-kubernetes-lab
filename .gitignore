@@ -1,0 +1,19 @@
+# Local credentials and cluster configuration
+.env
+.env.*
+!.env.example
+.kube/
+.kubeconfig
+kubeconfig
+kubeconfig-*
+*.kubeconfig
+*.pem
+*.key
+
+# Generated files
+*.log
+*.tmp
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
