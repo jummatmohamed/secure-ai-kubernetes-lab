@@ -1,19 +1,75 @@
-# Local credentials and cluster configuration
+# =========================
+# Secrets
+# =========================
+
 .env
 .env.*
-!.env.example
-.kube/
-.kubeconfig
-kubeconfig
-kubeconfig-*
-*.kubeconfig
-*.pem
 *.key
+*.pem
+*.crt
 
-# Generated files
-*.log
-*.tmp
-.DS_Store
+# Kubernetes credentials
+kubeconfig
+.kube/
+*.kubeconfig
+
+
+# =========================
+# Python
+# =========================
+
 __pycache__/
 *.py[cod]
+*.egg-info/
+
+venv/
 .venv/
+
+.pytest_cache/
+
+
+# =========================
+# Ansible
+# =========================
+
+*.retry
+.vault_pass
+vault-password*
+
+
+# =========================
+# Terraform - future use
+# =========================
+
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+
+# =========================
+# IDE/editor
+# =========================
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+
+
+# =========================
+# Operating system
+# =========================
+
+.DS_Store
+Thumbs.db
+
+
+# =========================
+# Logs/temp
+# =========================
+
+*.log
+tmp/
+temp/
