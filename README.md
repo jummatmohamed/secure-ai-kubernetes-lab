@@ -14,3 +14,23 @@
 | 8 | Hubble observability | Not started |
 | 9 | AI applications | Not started |
 | 10 | Zero-trust security | Not started |
+
+
+## Lab Environment
+
+This project currently uses two Ubuntu 22.04 LTS virtual machines.
+
+| Role | CPU | RAM | Storage |
+|---|---:|---:|---:|
+| Kubernetes Control Plane | 2 vCPU | ~8 GB | 20 GB |
+| Kubernetes Worker | 2 vCPU | ~8 GB | 20 GB |
+
+The nodes communicate over a private network.
+
+### Node Naming
+
+- `k8s-control`
+- `k8s-worker1`
+
+The underlying lab-provider hostnames are intentionally not used in
+project documentation.
