@@ -1,0 +1,30 @@
+Secure AI Kubernetes Lab
+Infrastructure Baseline
+
+CONTROL PLANE
+OS: Ubuntu 22.04.5 LTS
+Kernel: Linux 6.8
+CPU: 2 vCPU
+Memory: approximately 8 GB
+Storage: 20 GB
+Swap: Disabled
+
+WORKER
+OS: Ubuntu 22.04.5 LTS
+Kernel: Linux 6.8
+CPU: 2 vCPU
+Memory: approximately 8 GB
+Storage: 20 GB
+Swap: Disabled
+
+NETWORK VALIDATION
+
+Control -> Worker: PASS
+Worker -> Control: PASS
+
+Both nodes:
+- Private IPv4 connectivity: PASS
+- Default route: Available
+- Name resolution between lab nodes: PASS
+
+RESULT: PASS
