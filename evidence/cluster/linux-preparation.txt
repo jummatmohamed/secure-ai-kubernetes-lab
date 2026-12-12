@@ -1,0 +1,26 @@
+Secure AI Kubernetes Lab
+Linux Preparation Validation
+
+CONTROL PLANE
+
+overlay kernel module: PASS
+br_netfilter module: PASS
+bridge-nf-call-iptables: 1
+bridge-nf-call-ip6tables: 1
+ipv4 forwarding: 1
+swap disabled: PASS
+NTP synchronized: PASS
+UFW enabled: PASS
+
+WORKER
+
+overlay kernel module: PASS
+br_netfilter module: PASS
+bridge-nf-call-iptables: 1
+bridge-nf-call-ip6tables: 1
+ipv4 forwarding: 1
+swap disabled: PASS
+NTP synchronized: PASS
+UFW enabled: PASS
+
+RESULT: PASS
