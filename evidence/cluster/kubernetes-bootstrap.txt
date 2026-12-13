@@ -1,0 +1,25 @@
+Kubernetes Cluster Bootstrap
+
+Kubernetes: v1.35.12
+Container runtime: containerd 2.2.1
+
+Nodes:
+
+k8s-control
+Role: control-plane
+Address: private node network
+Status before CNI: NotReady
+
+k8s-worker1
+Role: worker
+Address: private node network
+Status before CNI: NotReady
+
+Worker kubelet: Active
+Worker -> Kubernetes API: PASS
+
+Expected current condition:
+Both nodes are NotReady because the CNI has not yet been deployed.
+
+Next milestone:
+Deploy Cilium CNI.
