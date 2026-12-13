@@ -1,0 +1,24 @@
+Secure AI Kubernetes Lab
+Phase 3 - Container Runtime Validation
+
+CONTROL PLANE
+Runtime: containerd 2.2.1
+Service state: active
+Service enabled: yes
+SystemdCgroup: true
+CRI images plugin: ok
+CRI runtime plugin: ok
+CRI gRPC plugin: ok
+Containerd socket: PASS
+
+WORKER
+Runtime: containerd 2.2.1
+Service state: active
+Service enabled: yes
+SystemdCgroup: true
+CRI images plugin: ok
+CRI runtime plugin: ok
+CRI gRPC plugin: ok
+Containerd socket: PASS
+
+RESULT: PASS
