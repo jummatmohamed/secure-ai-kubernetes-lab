@@ -1,0 +1,50 @@
+Secure AI Kubernetes Lab
+Phase 7 - Cilium CNI Validation
+
+Cilium CLI: v0.20.3
+Cilium Helm chart: v1.20.5
+Cilium agent image: v1.20.5
+
+CONFIGURATION
+
+IPAM mode: kubernetes
+Routing mode: tunnel
+Tunnel protocol: vxlan
+VXLAN transport port: UDP 8472
+Kube-proxy replacement: disabled
+Cilium operator replicas: 1
+
+COMPONENT HEALTH
+
+Cilium agents: 2/2 Ready
+Cilium Envoy DaemonSet: 2/2 Ready
+Cilium operator: 1/1 Ready
+
+CLUSTER HEALTH
+
+k8s-control: Ready
+k8s-worker1: Ready
+CoreDNS: 2/2 Running
+
+NETWORK VALIDATION
+
+Control-node pod:
+10.10.0.224
+
+Worker-node pod:
+10.10.3.142
+
+Control pod -> worker pod:
+PASS
+0% packet loss
+
+Worker pod -> control pod:
+PASS
+
+Host firewall:
+Enabled
+
+Cilium VXLAN through UFW:
+PASS
+
+RESULT: PASS

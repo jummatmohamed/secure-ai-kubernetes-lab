@@ -10,8 +10,8 @@
 | 4 | Kubernetes installation | ✅ Complete |
 | 5 | Kubernetes control plane | ✅ Complete |
 | 6 | Worker node join | ✅ Complete |
-| 7 | Cilium CNI | 🔄 In progress |
-| 8 | Hubble observability | Not started |
+| 7 | Cilium CNI | ✅ Complete |
+| 8 | Hubble observability | 🔄 In progress |
 | 9 | AI applications | Not started |
 | 10 | Zero-trust security | Not started |
 
@@ -34,3 +34,14 @@ The nodes communicate over a private network.
 
 The underlying lab-provider hostnames are intentionally not used in
 project documentation.
+
+## Software Versions
+
+| Component | Version |
+|---|---|
+| Ubuntu | 22.04.5 LTS |
+| Linux kernel | 6.8 |
+| containerd | 2.2.1 |
+| Kubernetes | 1.35.12 |
+| Cilium | 1.20.5 |
+| Cilium CLI | 0.20.3 |
