@@ -1,0 +1,18 @@
+PS E:\Projects\secure-ai-kubernetes-lab> $body = @{
+>>     question = "Why is BGP down?"    
+>> } | ConvertTo-Json                        
+PS E:\Projects\secure-ai-kubernetes-lab> try {     
+>>     Invoke-RestMethod `                  
+>>         -Uri "http://127.0.0.1:8000/ask" `
+>>         -Method POST `
+>>         -ContentType "application/json" `
+>>         -Body $body                                                  
+>> }                                                      
+>> catch {
+>>     Write-Host "HTTP Status:" ([int]$_.Exception.Response.StatusCode)
+>>     Write-Host "Backend failure detected successfully"
+>> }
+
+mode      question         answer                                                                     
+----      --------         ------                                                                     
+simulated Why is BGP down? Check BGP neighbor reachability, TCP port 179, and remote AS configuration.
