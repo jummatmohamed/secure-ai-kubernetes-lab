@@ -12,8 +12,8 @@
 | 6 | Worker node join | ✅ Complete |
 | 7 | Cilium CNI | ✅ Complete |
 | 8 | Hubble observability | ✅ Complete |
-| 9 | AI applications | 🔄 In progress |
-| 10 | Zero-trust security | Not started |
+| 9 | AI applications | ✅ Complete  |
+| 10 | Zero-trust security | 🔄 In progress |
 
 
 ## Lab Environment
